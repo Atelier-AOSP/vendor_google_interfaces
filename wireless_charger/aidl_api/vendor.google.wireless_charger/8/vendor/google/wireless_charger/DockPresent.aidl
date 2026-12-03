@@ -18,6 +18,13 @@
 
 package vendor.google.wireless_charger;
 @VintfStability
-interface IWirelessChargerInfoCallback {
-  oneway void alignInfoChanged(in vendor.google.wireless_charger.AlignInfo info);
+parcelable DockPresent {
+  boolean docked;
+  byte type = 15;
+  byte orientation;
+  boolean isGetInfoSupported;
+  int id;
+  int ptmc;
+  int product;
+  int src;
 }

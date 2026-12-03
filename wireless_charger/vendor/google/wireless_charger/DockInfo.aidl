@@ -11,9 +11,9 @@ parcelable DockInfo {
     boolean isGetInfoSupported;
     FirmwareVersion version;
     byte orientation;
-    byte type;
-    String qi;
-    String issuer;
-    byte compatibility;
+    byte type = 15;
+    String qi = "";
+    String issuer = "";
+    byte compatibility = -1;
     @nullable FirmwareVersion ota;
 }

@@ -18,17 +18,7 @@
 
 package vendor.google.wireless_charger;
 @VintfStability
-parcelable DockInfo {
-  String manufacturer;
-  String model;
-  String serial;
-  int maxFwSize;
-  boolean isGetInfoSupported;
-  vendor.google.wireless_charger.FirmwareVersion version;
-  byte orientation;
-  byte type;
-  String qi;
-  String issuer;
-  byte compatibility;
-  @nullable vendor.google.wireless_charger.FirmwareVersion ota;
+interface IWirelessChargerInfoCallback {
+  oneway void alignInfoChanged(in vendor.google.wireless_charger.AlignInfo info);
+  oneway void dockPresentChanged(in vendor.google.wireless_charger.DockPresent info);
 }

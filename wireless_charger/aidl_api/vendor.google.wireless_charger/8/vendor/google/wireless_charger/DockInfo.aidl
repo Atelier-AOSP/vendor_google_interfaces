@@ -18,12 +18,17 @@
 
 package vendor.google.wireless_charger;
 @VintfStability
-parcelable RtxStatusInfo {
-  byte mode;
-  int acctype;
-  boolean chgConnected;
-  int vout;
-  int iout;
-  int level;
-  byte reason;
+parcelable DockInfo {
+  String manufacturer;
+  String model;
+  String serial;
+  int maxFwSize;
+  boolean isGetInfoSupported;
+  vendor.google.wireless_charger.FirmwareVersion version;
+  byte orientation;
+  byte type = 15;
+  String qi = "";
+  String issuer = "";
+  byte compatibility = (-1) /* -1 */;
+  @nullable vendor.google.wireless_charger.FirmwareVersion ota;
 }

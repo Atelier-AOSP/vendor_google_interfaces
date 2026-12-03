@@ -8,5 +8,5 @@ parcelable RtxStatusInfo {
     int vout;
     int iout;
     int level;
-    byte reason;
+    byte reason = 15;
 }
