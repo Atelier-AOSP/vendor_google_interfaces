@@ -18,8 +18,17 @@
 
 package vendor.google.wireless_charger;
 @VintfStability
-parcelable PowerInfo {
-  int maximum = -1;
-  int negotiated = -1;
-  byte txlimitreason;
+parcelable DockInfo {
+  String manufacturer;
+  String model;
+  String serial;
+  int maxFwSize;
+  boolean isGetInfoSupported;
+  vendor.google.wireless_charger.FirmwareVersion version;
+  byte orientation;
+  byte type = 15;
+  String qi = "";
+  String issuer = "";
+  byte compatibility = (-1) /* -1 */;
+  @nullable vendor.google.wireless_charger.FirmwareVersion ota;
 }

@@ -25,4 +25,6 @@ parcelable DockPresent {
   boolean isGetInfoSupported;
   int id;
   int ptmc;
+  int product;
+  int src;
 }

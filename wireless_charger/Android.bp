@@ -23,7 +23,7 @@ aidl_interface {
     frozen: true,
     versions_with_info: [
         {
-            version: "7",
+            version: "8",
             imports: [],
         },
     ],

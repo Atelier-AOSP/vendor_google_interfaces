@@ -18,11 +18,7 @@
 
 package vendor.google.wireless_charger;
 @VintfStability
-parcelable DockPresent {
-  boolean docked;
-  byte type = 15;
-  byte orientation;
-  boolean isGetInfoSupported;
-  int id;
-  int ptmc;
+interface IWirelessChargerInfoCallback {
+  oneway void alignInfoChanged(in vendor.google.wireless_charger.AlignInfo info);
+  oneway void dockPresentChanged(in vendor.google.wireless_charger.DockPresent info);
 }

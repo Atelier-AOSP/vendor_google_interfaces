@@ -29,6 +29,6 @@ parcelable DockInfo {
   byte type = 15;
   String qi = "";
   String issuer = "";
-  byte compatibility = -1;
+  byte compatibility = (-1) /* -1 */;
   @nullable vendor.google.wireless_charger.FirmwareVersion ota;
 }
