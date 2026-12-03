@@ -1,0 +1,34 @@
+aidl_interface {
+    name: "com.google.input",
+
+    srcs: [
+        "com/google/input/**/*.aidl",
+    ],
+
+    stability: "vintf",
+    owner: "google",
+
+    backend: {
+        cpp: {
+            enabled: false,
+        },
+        java: {
+            enabled: true,
+            platform_apis: true,
+        },
+        // The vendor blobs ship com.google.input-V{2,8}-ndk.
+        ndk: {
+            enabled: false,
+        },
+    },
+    // Only V4 is reconstructed, the version stock SystemUIGoogle links. It is
+    // rebuilt from the V4 development snapshot (lineage-22.2 vendor blobs) with
+    // ContextPacket at its final layout, as stock SystemUIGoogle's V4 stub shows.
+    versions_with_info: [
+        {
+            version: "4",
+            imports: [],
+        },
+    ],
+    frozen: true,
+}
