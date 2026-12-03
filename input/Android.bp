@@ -1,0 +1,36 @@
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+aidl_interface {
+    name: "com.google.input",
+
+    srcs: [
+        "com/google/input/**/*.aidl",
+    ],
+
+    stability: "vintf",
+    owner: "google",
+
+    backend: {
+        cpp: {
+            enabled: false,
+        },
+        java: {
+            enabled: true,
+            platform_apis: true,
+        },
+        // The vendor blobs ship com.google.input-V{2,8}-ndk.
+        ndk: {
+            enabled: false,
+        },
+    },
+    // Stock freezes this interface at V8; only V8 is reconstructed.
+    versions_with_info: [
+        {
+            version: "8",
+            imports: [],
+        },
+    ],
+    frozen: true,
+}
